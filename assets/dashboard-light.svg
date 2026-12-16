@@ -21,16 +21,16 @@
     <circle r="48" fill="none" stroke="#A6FF00" stroke-width="14" stroke-linecap="round" transform="rotate(-90)"
       stroke-dasharray="301.59289474462014 301.59289474462014" stroke-dashoffset="0"/><circle r="30" fill="none" stroke="#00D8FE" stroke-opacity=".22" stroke-width="14"/>
     <circle r="30" fill="none" stroke="#00D8FE" stroke-width="14" stroke-linecap="round" transform="rotate(-90)"
-      stroke-dasharray="50.26548245743668 188.49555921538757" stroke-dashoffset="0"/></g>
+      stroke-dasharray="56.54866776461627 188.49555921538757" stroke-dashoffset="0"/></g>
     <g transform="translate(250 10)">
       <text x="0" y="90" font-size="15" font-weight="600" fill="#000000">Contribute</text>
-      <text x="0" y="132" font-size="36" font-weight="700" fill="#FA114F" letter-spacing="-0.5">121<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">/40</tspan></text>
-      <text x="0" y="160" font-size="13" fill="#8E8E93">+111 vs last week</text></g><g transform="translate(446 10)">
+      <text x="0" y="132" font-size="36" font-weight="700" fill="#FA114F" letter-spacing="-0.5">101<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">/40</tspan></text>
+      <text x="0" y="160" font-size="13" fill="#8E8E93">+63 vs last week</text></g><g transform="translate(446 10)">
       <text x="0" y="90" font-size="15" font-weight="600" fill="#000000">Active days</text>
       <text x="0" y="132" font-size="36" font-weight="700" fill="#34C759" letter-spacing="-0.5">7<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">/7 DAYS</tspan></text>
       <text x="0" y="160" font-size="13" fill="#8E8E93">21 of last 30 days</text></g><g transform="translate(642 10)">
       <text x="0" y="90" font-size="15" font-weight="600" fill="#000000">Streak</text>
-      <text x="0" y="132" font-size="36" font-weight="700" fill="#00D8FE" letter-spacing="-0.5">8<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">/30 DAYS</tspan></text>
+      <text x="0" y="132" font-size="36" font-weight="700" fill="#00D8FE" letter-spacing="-0.5">9<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">/30 DAYS</tspan></text>
       <text x="0" y="160" font-size="13" fill="#8E8E93">Best run 9 days</text></g>
   </g>
 
@@ -41,29 +41,29 @@
     <text x="40" y="33" font-size="15" font-weight="600" fill="#FF9500">Contributions</text>
     <text x="372" y="33" text-anchor="end" font-size="13" fill="#8E8E93">Last 7 days</text>
     <path d="M382 23 l5 5 -5 5" stroke="#8E8E93" stroke-opacity=".6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="24" y="82" font-size="34" font-weight="700" fill="#000000" letter-spacing="-0.5">121<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">this week</tspan></text>
-    <g transform="translate(24 106)"><g transform="translate(0 0)"><rect x="0" y="10" width="28" height="90" rx="6" fill="#FF9500" fill-opacity="0.55">
-      <animate attributeName="height" from="0" to="90" dur=".8s" begin="0s" fill="freeze"/>
-      <animate attributeName="y" from="100" to="10" dur=".8s" begin="0s" fill="freeze"/></rect>
-      <text x="14" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">W</text><rect x="46" y="47.74193548387096" width="28" height="52.25806451612904" rx="6" fill="#FF9500" fill-opacity="0.55">
-      <animate attributeName="height" from="0" to="52.25806451612904" dur=".8s" begin="0.1s" fill="freeze"/>
-      <animate attributeName="y" from="100" to="47.74193548387096" dur=".8s" begin="0.1s" fill="freeze"/></rect>
-      <text x="60" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">T</text><rect x="92" y="85.48387096774194" width="28" height="14.516129032258064" rx="6" fill="#FF9500" fill-opacity="0.55">
-      <animate attributeName="height" from="0" to="14.516129032258064" dur=".8s" begin="0.2s" fill="freeze"/>
-      <animate attributeName="y" from="100" to="85.48387096774194" dur=".8s" begin="0.2s" fill="freeze"/></rect>
-      <text x="106" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">F</text><rect x="138" y="30.322580645161295" width="28" height="69.6774193548387" rx="6" fill="#FF9500" fill-opacity="0.55">
-      <animate attributeName="height" from="0" to="69.6774193548387" dur=".8s" begin="0.30000000000000004s" fill="freeze"/>
-      <animate attributeName="y" from="100" to="30.322580645161295" dur=".8s" begin="0.30000000000000004s" fill="freeze"/></rect>
-      <text x="152" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">S</text><rect x="184" y="82.58064516129032" width="28" height="17.419354838709676" rx="6" fill="#FF9500" fill-opacity="0.55">
-      <animate attributeName="height" from="0" to="17.419354838709676" dur=".8s" begin="0.4s" fill="freeze"/>
-      <animate attributeName="y" from="100" to="82.58064516129032" dur=".8s" begin="0.4s" fill="freeze"/></rect>
-      <text x="198" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">S</text><rect x="230" y="41.935483870967744" width="28" height="58.064516129032256" rx="6" fill="#FF9500" fill-opacity="0.55">
-      <animate attributeName="height" from="0" to="58.064516129032256" dur=".8s" begin="0.5s" fill="freeze"/>
-      <animate attributeName="y" from="100" to="41.935483870967744" dur=".8s" begin="0.5s" fill="freeze"/></rect>
-      <text x="244" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">M</text><rect x="276" y="50.645161290322584" width="28" height="49.354838709677416" rx="6" fill="#FF9500" fill-opacity="1">
-      <animate attributeName="height" from="0" to="49.354838709677416" dur=".8s" begin="0.6000000000000001s" fill="freeze"/>
-      <animate attributeName="y" from="100" to="50.645161290322584" dur=".8s" begin="0.6000000000000001s" fill="freeze"/></rect>
-      <text x="290" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">T</text></g></g>
+    <text x="24" y="82" font-size="34" font-weight="700" fill="#000000" letter-spacing="-0.5">101<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">this week</tspan></text>
+    <g transform="translate(24 106)"><g transform="translate(0 0)"><rect x="0" y="32.5" width="28" height="67.5" rx="6" fill="#FF9500" fill-opacity="0.55">
+      <animate attributeName="height" from="0" to="67.5" dur=".8s" begin="0s" fill="freeze"/>
+      <animate attributeName="y" from="100" to="32.5" dur=".8s" begin="0s" fill="freeze"/></rect>
+      <text x="14" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">T</text><rect x="46" y="81.25" width="28" height="18.75" rx="6" fill="#FF9500" fill-opacity="0.55">
+      <animate attributeName="height" from="0" to="18.75" dur=".8s" begin="0.1s" fill="freeze"/>
+      <animate attributeName="y" from="100" to="81.25" dur=".8s" begin="0.1s" fill="freeze"/></rect>
+      <text x="60" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">F</text><rect x="92" y="10" width="28" height="90" rx="6" fill="#FF9500" fill-opacity="0.55">
+      <animate attributeName="height" from="0" to="90" dur=".8s" begin="0.2s" fill="freeze"/>
+      <animate attributeName="y" from="100" to="10" dur=".8s" begin="0.2s" fill="freeze"/></rect>
+      <text x="106" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">S</text><rect x="138" y="77.5" width="28" height="22.5" rx="6" fill="#FF9500" fill-opacity="0.55">
+      <animate attributeName="height" from="0" to="22.5" dur=".8s" begin="0.30000000000000004s" fill="freeze"/>
+      <animate attributeName="y" from="100" to="77.5" dur=".8s" begin="0.30000000000000004s" fill="freeze"/></rect>
+      <text x="152" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">S</text><rect x="184" y="25" width="28" height="75" rx="6" fill="#FF9500" fill-opacity="0.55">
+      <animate attributeName="height" from="0" to="75" dur=".8s" begin="0.4s" fill="freeze"/>
+      <animate attributeName="y" from="100" to="25" dur=".8s" begin="0.4s" fill="freeze"/></rect>
+      <text x="198" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">M</text><rect x="230" y="13.75" width="28" height="86.25" rx="6" fill="#FF9500" fill-opacity="0.55">
+      <animate attributeName="height" from="0" to="86.25" dur=".8s" begin="0.5s" fill="freeze"/>
+      <animate attributeName="y" from="100" to="13.75" dur=".8s" begin="0.5s" fill="freeze"/></rect>
+      <text x="244" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">T</text><rect x="276" y="81.25" width="28" height="18.75" rx="6" fill="#FF9500" fill-opacity="1">
+      <animate attributeName="height" from="0" to="18.75" dur=".8s" begin="0.6000000000000001s" fill="freeze"/>
+      <animate attributeName="y" from="100" to="81.25" dur=".8s" begin="0.6000000000000001s" fill="freeze"/></rect>
+      <text x="290" y="120" text-anchor="middle" font-size="12" fill="#8E8E93">W</text></g></g>
   </g>
 
   
@@ -73,17 +73,17 @@
     <text x="40" y="33" font-size="15" font-weight="600" fill="#5856D6">Languages</text>
     <text x="372" y="33" text-anchor="end" font-size="13" fill="#8E8E93">51 repos</text>
     <path d="M382 23 l5 5 -5 5" stroke="#8E8E93" stroke-opacity=".6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="24" y="82" font-size="34" font-weight="700" fill="#000000" letter-spacing="-0.5">TypeScript<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">31%</tspan></text>
-    <g transform="translate(24 104)"><rect x="0" y="0" width="134.3069837742206" height="14" rx="4" fill="#5856D6"/><rect x="137.3069837742206" y="0" width="89.43108599979243" height="14" rx="4" fill="#30B0C7"/><rect x="229.73806977401304" y="0" width="71.53388287195341" height="14" rx="4" fill="#FF9500"/><rect x="304.27195264596645" y="0" width="45.09352044219551" height="14" rx="4" fill="#FF2D55"/><rect x="352.36547308816193" y="0" width="24.63452691183805" height="14" rx="4" fill="#AF52DE"/></g>
+    <text x="24" y="82" font-size="34" font-weight="700" fill="#000000" letter-spacing="-0.5">TypeScript<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">32%</tspan></text>
+    <g transform="translate(24 104)"><rect x="0" y="0" width="139.27175843732897" height="14" rx="4" fill="#5856D6"/><rect x="142.27175843732897" y="0" width="87.54022189091984" height="14" rx="4" fill="#30B0C7"/><rect x="232.8119803282488" y="0" width="70.00914211517157" height="14" rx="4" fill="#FF9500"/><rect x="305.8211224434204" y="0" width="44.10967057513151" height="14" rx="4" fill="#FF2D55"/><rect x="352.9307930185519" y="0" width="24.069206981448126" height="14" rx="4" fill="#AF52DE"/></g>
     <g transform="translate(24 150)">
     <g transform="translate(0 0)">
       <circle cx="5" cy="-4" r="5" fill="#5856D6"/>
       <text x="16" y="1" font-size="14" fill="#000000">TypeScript</text>
-      <text x="180" y="1" text-anchor="end" font-size="14" fill="#8E8E93">31%</text></g>
+      <text x="180" y="1" text-anchor="end" font-size="14" fill="#8E8E93">32%</text></g>
     <g transform="translate(200 0)">
       <circle cx="5" cy="-4" r="5" fill="#30B0C7"/>
       <text x="16" y="1" font-size="14" fill="#000000">JavaScript</text>
-      <text x="180" y="1" text-anchor="end" font-size="14" fill="#8E8E93">21%</text></g>
+      <text x="180" y="1" text-anchor="end" font-size="14" fill="#8E8E93">20%</text></g>
     <g transform="translate(0 26)">
       <circle cx="5" cy="-4" r="5" fill="#FF9500"/>
       <text x="16" y="1" font-size="14" fill="#000000">Dart</text>
@@ -105,14 +105,14 @@
     <text x="40" y="33" font-size="15" font-weight="600" fill="#AF52DE">Trends</text>
     <text x="796" y="33" text-anchor="end" font-size="13" fill="#8E8E93">26 weeks</text>
     <path d="M806 23 l5 5 -5 5" stroke="#8E8E93" stroke-opacity=".6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="24" y="66" font-size="15" fill="#000000">Your contributions are trending <tspan font-weight="700" fill="#AF52DE">up</tspan> — 471 in the last year.</text>
-    <g transform="translate(24 72)"><path d="M0.0 62.7 L31.4 70.0 L62.7 69.2 L94.1 70.0 L125.4 68.4 L156.8 70.0 L188.2 70.0 L219.5 70.0 L250.9 70.0 L282.2 70.0 L313.6 70.0 L345.0 69.2 L376.3 61.9 L407.7 69.2 L439.0 70.0 L470.4 70.0 L501.8 70.0 L533.1 70.0 L564.5 57.0 L595.8 67.6 L627.2 31.7 L658.6 0.0 L689.9 52.1 L721.3 48.8 L752.6 5.7 L784.0 35.0 L784 70 L0 70 Z" fill="url(#tr)"/><path d="M0.0 62.7 L31.4 70.0 L62.7 69.2 L94.1 70.0 L125.4 68.4 L156.8 70.0 L188.2 70.0 L219.5 70.0 L250.9 70.0 L282.2 70.0 L313.6 70.0 L345.0 69.2 L376.3 61.9 L407.7 69.2 L439.0 70.0 L470.4 70.0 L501.8 70.0 L533.1 70.0 L564.5 57.0 L595.8 67.6 L627.2 31.7 L658.6 0.0 L689.9 52.1 L721.3 48.8 L752.6 5.7 L784.0 35.0" fill="none" stroke="#5856D6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-      <circle cx="784" cy="35" r="5" fill="#5856D6" stroke="#FFFFFF" stroke-width="2"/></g>
+    <text x="24" y="66" font-size="15" fill="#000000">Your contributions are trending <tspan font-weight="700" fill="#AF52DE">up</tspan> — 482 in the last year.</text>
+    <g transform="translate(24 72)"><path d="M0.0 62.7 L31.4 70.0 L62.7 69.2 L94.1 70.0 L125.4 68.4 L156.8 70.0 L188.2 70.0 L219.5 70.0 L250.9 70.0 L282.2 70.0 L313.6 70.0 L345.0 69.2 L376.3 61.9 L407.7 69.2 L439.0 70.0 L470.4 70.0 L501.8 70.0 L533.1 70.0 L564.5 57.0 L595.8 67.6 L627.2 31.7 L658.6 0.0 L689.9 52.1 L721.3 48.8 L752.6 5.7 L784.0 26.0 L784 70 L0 70 Z" fill="url(#tr)"/><path d="M0.0 62.7 L31.4 70.0 L62.7 69.2 L94.1 70.0 L125.4 68.4 L156.8 70.0 L188.2 70.0 L219.5 70.0 L250.9 70.0 L282.2 70.0 L313.6 70.0 L345.0 69.2 L376.3 61.9 L407.7 69.2 L439.0 70.0 L470.4 70.0 L501.8 70.0 L533.1 70.0 L564.5 57.0 L595.8 67.6 L627.2 31.7 L658.6 0.0 L689.9 52.1 L721.3 48.8 L752.6 5.7 L784.0 26.0" fill="none" stroke="#5856D6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <circle cx="784" cy="26.046511627906973" r="5" fill="#5856D6" stroke="#FFFFFF" stroke-width="2"/></g>
   </g>
 
   <g transform="translate(24 796)"><rect width="196" height="96" rx="20" fill="#FFFFFF"/>
-        <text x="20" y="32" font-size="13" font-weight="600" fill="#FF9500">Stars earned</text><text x="20" y="74" font-size="28" font-weight="700" fill="#000000" letter-spacing="-0.5">44<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">★</tspan></text></g><g transform="translate(236 796)"><rect width="196" height="96" rx="20" fill="#FFFFFF"/>
-        <text x="20" y="32" font-size="13" font-weight="600" fill="#30B0C7">Pull requests</text><text x="20" y="74" font-size="28" font-weight="700" fill="#000000" letter-spacing="-0.5">46<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">PRs</tspan></text></g><g transform="translate(448 796)"><rect width="196" height="96" rx="20" fill="#FFFFFF"/>
+        <text x="20" y="32" font-size="13" font-weight="600" fill="#FF9500">Stars earned</text><text x="20" y="74" font-size="28" font-weight="700" fill="#000000" letter-spacing="-0.5">45<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">★</tspan></text></g><g transform="translate(236 796)"><rect width="196" height="96" rx="20" fill="#FFFFFF"/>
+        <text x="20" y="32" font-size="13" font-weight="600" fill="#30B0C7">Pull requests</text><text x="20" y="74" font-size="28" font-weight="700" fill="#000000" letter-spacing="-0.5">48<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">PRs</tspan></text></g><g transform="translate(448 796)"><rect width="196" height="96" rx="20" fill="#FFFFFF"/>
         <text x="20" y="32" font-size="13" font-weight="600" fill="#FF2D55">Public repos</text><text x="20" y="74" font-size="28" font-weight="700" fill="#000000" letter-spacing="-0.5">51<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">repos</tspan></text></g><g transform="translate(660 796)"><rect width="196" height="96" rx="20" fill="#FFFFFF"/>
         <text x="20" y="32" font-size="13" font-weight="600" fill="#34C759">Since</text><text x="20" y="74" font-size="28" font-weight="700" fill="#000000" letter-spacing="-0.5">2024<tspan font-size="16" font-weight="600" fill="#8E8E93" dx="4">on GitHub</tspan></text></g>
 </svg>
